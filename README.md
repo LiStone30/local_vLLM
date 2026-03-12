@@ -25,6 +25,9 @@ vllm/vllm-openai:v0.11.0 \
 --enable-auto-tool-choice \
 --tool-call-parser hermes
 
+
+
+
 listone@listone-MS-7D36:~$ curl http://127.0.0.1:50003/v1/chat/completions \
   -H "Content-Type: application/json" \
   -d '{
